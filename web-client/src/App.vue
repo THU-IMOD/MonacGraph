@@ -318,6 +318,11 @@ result.size()`
     title: 'ShortestPath: Find the Shortest Path',
     description: 'Cheapest OUT-directed path from vertex 0 to vertex 1',
     query: 'g.ShortestPath(0, 1).executeForWeb()'
+  },
+  {
+    title: 'KShortest: Three Cheapest Paths',
+    description: 'Three cheapest OUT-directed paths from vertex 0 to vertex 1',
+    query: 'g.KShortest(0, 1).k(3).executeForWeb()'
   }
 ])
 

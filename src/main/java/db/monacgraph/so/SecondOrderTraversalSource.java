@@ -87,6 +87,11 @@ public class SecondOrderTraversalSource extends GraphTraversalSource {
         return new ShortestPathQueryBuilder(this, sourceId, targetId);
     }
 
+    /** K directed cheapest paths from source to target. */
+    public KShortestQueryBuilder KShortest(Object sourceId, Object targetId) {
+        return new KShortestQueryBuilder(this, sourceId, targetId);
+    }
+
     public BfsQueryBuilder BFS(Object id) {
         return new BfsQueryBuilder(this, id);
     }
